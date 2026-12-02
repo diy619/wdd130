@@ -292,7 +292,6 @@ footer p {
 }
 
 .information button {
-    padding: 10px;
     width: 100%;
     background-color: var(--accent1-color);
     color: white;
