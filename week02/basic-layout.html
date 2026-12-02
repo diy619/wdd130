@@ -4,34 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A basic HTML structure example using semantic HTML elements">
-    <meta name="Author" content="Eghe Destiny">
-    <title>Basic HTML Structure.</title>
-
+    <link rel="stylesheet" href="styles/forms.css">
+    <title>Document</title>
 </head>
 
 <body>
-    <header>
+    <form>
+        <fieldset>
+            <legend>Contact information</legend>
+            <label for="first name">First Name</label>
+            <input type="text" id="first name" required>
+            <label for="last name">Last Name</label>
+            <input type="text" id="last name" required>
+            <label for="sex">Sex</label>
+            <select name="sex" id="sex">
+                <option value="1">Male</option>
+                <option value="2">Female</option>
+            </select>
+            <fieldset>
+                <legend>Personal questions</legend>
+                <label for="pet">Do you have a pet?</label>
+                <input type="checkbox" name="pet" id="pet">
+            </fieldset>
 
-        <img src="images/basic-logo.png" alt="basic-logo" width="128" height="128">
-    </header>
-    <nav>
-        <ul>
-            <li><a href="http://www.wikipedia.org"></a></li>
-            <li><a href="http://www.google.com"></a></li>
+        </fieldset>
+        <button type="submit">Subit appliction</button>
+    </form>
 
-        </ul>
-    </nav>
-    <main>
-        <h1> Basic HTML Structure</h1>
-        <h2> Heading </h2>
-        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa!</p>
-
-    </main>
-    <aside>
-        <img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/accra-ghana/800x500/accra-ghana-temple-759298-wallpaper.jpg" alt="Accra Ghana Temple" width="200">
-
-    </aside>
 </body>
 
 </html>
