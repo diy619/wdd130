@@ -11,6 +11,7 @@ header a {
     color: var(--accent2-color);
     border-color: var(--accent1-color);
     padding: 10px;
+    text-decoration: none;
 }
 
 nav {
@@ -132,7 +133,6 @@ article {
 
 .hero h1 {
 
-    left: 20px;
     position: absolute;
     top: 5px;
     width: 100%;
@@ -316,4 +316,214 @@ footer p {
 .maps {
     margin: 0;
     padding: 0;
+}
+
+.cta-newsletter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.homenewsletter form {
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+}
+
+.homenewsletter fieldset {
+    border: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+.homenewsletter input[type="text"],
+.homenewsletter input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.homenewsletter button {
+    width: 100%;
+    background-color: var(--accent1-color);
+    color: white;
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.actioncall {
+    border-radius: 8px;
+}
+
+.actioncall h2 {
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+
+    text-align: center;
+    margin: 0;
+    align-self: center;
+    align-items: center;
+    margin: 0;
+    width: 50%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-style: italic;
+
+}
+
+.actioncall p {
+    background-color: var(--primary-color);
+    padding: 15px;
+    color: var(--secondary-color);
+    width: 100%;
+    margin: 0;
+    text-align: justify;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.call a {
+    width: 50%;
+    align-items: center;
+    background-color: var(--accent1-color);
+    color: white;
+    margin-top: 10px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-style: italic;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.offer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--accent1-color);
+}
+
+.gallery figure {
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    border: 50px var(--secondary-color);
+}
+
+.offer h2 {
+    align-items: center;
+    background-color: var(--accent2-color);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery figcaption {
+    color: var(--secondary-color);
+}
+
+.tripsimages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tripsimages figure {
+    text-align: center;
+}
+
+.tripsimages img {
+    width: 100%;
+    height: auto;
+}
+
+.tripsimages figcaption {
+    color: var(--primary-color);
+
+}
+
+.tripsimages p {
+    text-align: justify;
+}
+
+.tripsimages h2 {
+    text-align: center;
+
+}
+
+.trips h1 {
+    text-align: center;
+    bottom: 19px;
+}
+
+.schedule {
+    padding: 30px;
+    text-align: center;
+}
+
+.schedule table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule h2 {
+    text-align: center;
+}
+
+.schedule th {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 15px;
+}
+
+.schedule td {
+    padding: 15px;
+    border: 1px solid var(--primary-color);
+    text-align: center;
+}
+
+.schedule tbody tr:nth-child(even) {
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+}
+
+.trip-cta1 {
+    display: flex;
+    align-items: center;
+}
+
+.trip-cta1 h2 {
+    text-align: center;
+    position: relative;
+    bottom: 15px;
+}
+
+.trip-cta1 p {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    width: 100%;
+    position: relative;
+    top: 10px;
 }
